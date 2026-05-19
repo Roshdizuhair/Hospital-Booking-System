@@ -1,0 +1,15 @@
+{% extends 'appointments/base.html' %}
+
+{% block content %}
+
+<h1 class="page-title">Book an Appointment</h1>
+
+<div class="form-container">
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Book Now</button>
+    </form>
+</div>
+
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends 'appointments/base.html' %}
+
+{% block content %}
+
+<section class="hero">
+    <h1>Hospital Appointment System</h1>
+    <p>A simple website that helps patients book appointments with doctors online.</p>
+    <a href="{% url 'book' %}" class="btn">Book Appointment</a>
+</section>
+
+<section class="info">
+    <div>
+        <h2>Easy Booking</h2>
+        <p>Patients can choose a doctor, date, and time.</p>
+    </div>
+
+    <div>
+        <h2>Doctor List</h2>
+        <p>Patients can view available doctors and their specializations.</p>
+    </div>
+
+    <div>
+        <h2>Cancel Anytime</h2>
+        <p>Appointments can be cancelled from the appointments page.</p>
+    </div>
+</section>
+
+{% endblock %}
